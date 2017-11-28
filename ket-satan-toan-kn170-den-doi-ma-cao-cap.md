@@ -11,7 +11,7 @@ Hãng sản xuất: Két sắt cao cấp
 Màu sơn: xanh đen -  cánh: xám trắng
 Bảo Hành: 36 tháng -  Hàng Mới 100% - Ms Trang: 0986 330 404
 
-[két sắt an toàn kn170 đen đổi mã](http://ketsatcaocap.vn/chi-tiet/ket-sat-an-toan-kn170-den-doi-ma) cao cấp là sản phẩm của công ty cổ phần thiết bị và thiết bị ngân hàng, sản xuất Vault của Việt Nam dựa trên tiêu chuẩn quốc tế ISO 9001: 2008.
+[két sắt an toàn kn170 đen đổi mã](http://ketsatcaocap.vn/chi-tiet/ket-sat-an-toan-kn170-den-doi-ma) cao cấp là sản phẩm của công ty cổ phần thiết bị vật tư ngân hàng và an toàn kho quỹ viêt nam dựa trên tiêu chuẩn quốc tế ISO 9001: 2008.
 ## những ưu điểm của sản phẩm
 Lựa chọn mua két sắt an toàn KN170 đang được đưa ra thị trường với kiểu dáng thiết kế ở vị trí thẳng đứng, với hệ thống khóa, sử dụng khóa, chúng tôi có thể dễ dàng thay đổi mật khẩu theo ý muốn bằng khóa khóa bằng tay cầm. , thuận tiện hơn để mở bể.
 

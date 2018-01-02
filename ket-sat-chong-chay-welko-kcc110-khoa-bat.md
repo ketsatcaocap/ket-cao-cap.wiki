@@ -28,16 +28,21 @@ Còn đế két được làm bằng đế cao su, có thể dễ di chuyển đ
 xem thêm những sản phẩm liên quan khác ->> [https://myspace.com/ketsatcaocap](https://myspace.com/ketsatcaocap)
  
 ## Chính sách bán hàng
+
 Giao hàng miễn phí tận nhà Hà Nội và Hồ chí Minh( Giao nhanh, đúng hẹn)
 Thanh toán khi nhận hàng( có thể chuyển khoản)
 Kiểm tra hàng tại nhà không ưng không mua ( Có thể đổi sang sản phẩm khác nếu chưa ưng ý)
 Hướng dẫn sử dụng, bảo hành tại nhà tận tình miễn phí
 Đổi trả trong vòng 1 năm lỗi của nhà sản xuất 
 Làm việc từ 7h đến 22h cả thứ 7,CN và ngày lễ
-LIÊN HỆ MUA HÀNG
-Hãy liên hệ ngay với chúng tôi để được tư vấn hoàn toàn miễn phí sản phẩm két sắt, két bạc sao cho phù hợp nhất với gia đình bạn. 
+
+## LIÊN HỆ MUA HÀNG
+Hãy liên hệ ngay với chúng tôi để được tư vấn hoàn toàn miễn phí sản phẩm két sắt, két bạc sao cho phù hợp nhất với gia đình bạn.
+ 
 Két sắt cao cấp — tư vấn và bán két sắt tốt nhất. 
+
 Hotline: 0986 330404
+
 Website : [http://ketsatcaocap.vn](http://ketsatcaocap.vn)
  
 
